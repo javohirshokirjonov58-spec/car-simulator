@@ -1,0 +1,26 @@
+{
+  "name": "euroagro-drive-3d",
+  "version": "1.0.0",
+  "description": "EuroAgro Drive 3D — Professional 3D Auto, Logistics & Farm Open-World Simulator (Three.js + TypeScript)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "happy-dom": "^20.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "author": "Javakhir <javohirshokirjonov58@users.noreply.github.com>",
+  "license": "MIT"
+}
